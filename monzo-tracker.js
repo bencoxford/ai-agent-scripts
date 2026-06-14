@@ -21,7 +21,7 @@ const WORKSPACE  = path.join(__dirname, '..');
 const TRACKER    = path.join(WORKSPACE, 'finance_tracker.md');
 const SA_PATH    = path.join(WORKSPACE, 'secrets', 'google-service-account.json');
 
-// ─── Ben's budget targets ────────────────────────────────────────────────────
+// ─── Budget targets ─────────────────────────────────────────────────────────
 // monzoCategory must match the label in the Budget Tracker tab of Google Sheets
 const BUDGET_LINES = [
   { label: 'Bills',           monzoCategory: 'Bills',             budget: 800 },

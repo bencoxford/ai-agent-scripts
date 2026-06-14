@@ -22,7 +22,7 @@ DB_PATH = "/home/node/.openclaw/HealthConnect/extracted/health_connect_export.db
 # ─── Timezone offset ─────────────────────────────────────────────────────────
 # Automatically pick the right offset based on today's date:
 #   ET (UTC-4)  until 2026-05-22
-#   BST (UTC+1) from  2026-05-23 onward (Ben moves back to London)
+#   BST (UTC+1) from  2026-05-23 onward (timezone change)
 _today = datetime.utcnow().date()
 _bst_start = __import__('datetime').date(2026, 5, 23)
 DEFAULT_OFFSET_HOURS = 1 if _today >= _bst_start else -4

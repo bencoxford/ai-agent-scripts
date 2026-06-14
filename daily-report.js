@@ -154,7 +154,7 @@ async function getCalendarEvents() {
 // ─── Word of the Day ───────────────────────────────────────────────────────────────
 
 // ─── Timezone helpers ────────────────────────────────────────────────────────
-// Ben is in ET (UTC-4) until 2026-05-22, then BST (UTC+1) from 2026-05-23.
+// User timezone: ET (UTC-4) until 2026-05-22, then BST (UTC+1) from 2026-05-23.
 
 function getUserTimezone() {
   const now = new Date();
@@ -431,7 +431,7 @@ function buildReport(garmin, events, budget, weather, includeWeather = true, inc
   const today = fmtDateLong(new Date());
   const lines = [];
 
-  lines.push(`Good morning Ben! Here's your daily report for ${today}.`);
+  lines.push(`Good morning! Here's your daily report for ${today}.`);
   lines.push('');
 
   // Weather
@@ -774,7 +774,7 @@ function buildEmailHtml(garmin, events, budget, weather, ringSleep = null, words
 <body>
 <div class="wrapper">
   <div class="header">
-    <h1>🌿 Good morning, Ben!</h1>
+    <h1>🌿 Good morning!</h1>
     <p>${today}</p>
   </div>
   ${weatherSection}
@@ -990,8 +990,8 @@ async function main() {
   ]);
 
   const weather = { london: londonWeather };
-  const todoRaw = fs.existsSync('/home/node/.openclaw/obsidianvault/Ben\'sNotes/todo.md')
-    ? fs.readFileSync('/home/node/.openclaw/obsidianvault/Ben\'sNotes/todo.md', 'utf8')
+  const todoPath = '/home/node/.openclaw/obsidianvault/notes/todo.md';
+  const todoRaw = fs.existsSync(todoPath) ? fs.readFileSync(todoPath, 'utf8')
     : '';
   const todos = todoRaw.split('\n')
     .filter(l => l.trim().startsWith('- [ ]'))

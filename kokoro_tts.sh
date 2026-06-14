@@ -3,7 +3,7 @@
 #
 # Usage:
 #   kokoro_tts.sh "Text to speak"                    # prints WAV path
-#   kokoro_tts.sh "Text to speak" +44123456789120       # generates + sends to WhatsApp
+#   kokoro_tts.sh "Text to speak" <whatsapp_number>    # generates + sends to WhatsApp
 #
 # Environment:
 #   KOKORO_URL    - base URL for Kokoro TTS (default: http://<kokoro service IP>:7860)

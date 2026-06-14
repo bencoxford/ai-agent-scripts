@@ -21,7 +21,7 @@ const { getGroceryList, getWeeklyMeals } = require('./nutrition-plan');
 const FINANCE_MD   = path.join(__dirname, '..', 'finance_tracker.md');
 
 // ─── Timezone helpers ────────────────────────────────────────────────────────
-// Ben is in ET (UTC-4) until 2026-05-22, then BST (UTC+1) from 2026-05-23.
+// User timezone: ET (UTC-4) until 2026-05-22, then BST (UTC+1) from 2026-05-23.
 
 function getUserTimezone() {
   const now = new Date();
